@@ -41,7 +41,7 @@ A protože si děti lektora velmi oblíbily, mají možnost si s ním procvičov
 
 | Skupina | věk         | den      | čas           | lektor         | učebna     |         |
 |---------|-------------|----------|---------------|----------------|----------------------|
-| 1       | 9-11 let    | pondělí  | 13:10-14:10   | John Barker	  | 301        |  volno  |
+| 1       | 9-11 let    | pondělí  | 13:10-14:10   | John Barker	  | 301        |  plno   |
 | 2       | 10-12 let   | pondělí  | 14:20-15:20   | John Barker    | 301        |  plno   |
 
 {: .table .table-striped }
